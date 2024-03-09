@@ -63,5 +63,6 @@ interface IPlayer {
 # Game Finite State Machine
 
 # Animation
+![Codename Recon Meeting Spriter(2)](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/b3c2f9ef-0994-4ab1-a5d7-17e8893a9872)
 
 # Multiplayer
