@@ -1,5 +1,11 @@
 # File Structure
 ## Repository
+The repository follows this folder structure:
+
+* `client`: Contains the game client codebase.
+* `backend`: Contains the server-side codebase for multiplayer functionality.
+* `types`: Contains shared game data and types that are used by both the client and backend.
+
 ## Client
 
 # Map Structure
