@@ -61,8 +61,9 @@ interface IPlayer {
 ```
 
 # Game Finite State Machine
+![FSM States](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/bfaf7ed7-6710-4c39-905e-bcd725dc9c1e)
 
 # Animation
-![Codename Recon Meeting Spriter(2)](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/b3c2f9ef-0994-4ab1-a5d7-17e8893a9872)
+![Animations](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/b3c2f9ef-0994-4ab1-a5d7-17e8893a9872)
 
 # Multiplayer
