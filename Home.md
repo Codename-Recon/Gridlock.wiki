@@ -4,17 +4,19 @@ Here you will find information of the project and more...
 
 
 # Recomemndations
-## P/R
+## Pull Request
 
-* The comments on a P/R should be resolved by the person that created it, except when the person explicitly (in the P/R or in private) allows to be resolved without his opinion
+* The comments on a Pull Request should be resolved by the person who created it, unless they explicitly allow someone else to resolve it. This can be indicated in the P/R itself or through private communication.
 
 
 ## Discussions
 
-With the Discussions features of github, seems to be designed to have possible solutions and being able to vote to the solutions/proposals.
+GitHub's Discussions feature is designed to facilitate possible solutions and allow for voting on solutions/proposals. To make the most of this feature, we recommend keeping discussions organized as follows:
 
-__Proposal__:
-For that will be good to try to keep the discussions in that order, The first message of the discussion is what explains the problem, and all the things that should be taken in consideration, also from comments in the discussion itself. 
-There will be a thread of discussion, and then every proposal should be a new thread, the threads can be voted up, and will be nice if people vote them up. 
+* The first message in a discussion should clearly explain the problem and any relevant considerations.
+* Each proposal should be its own thread within the discussion.
+* Threads can be voted up to indicate their popularity or usefulness.
+
+We encourage everyone to participate in discussions and vote on proposals. By doing so, we can ensure that the best solutions rise to the top and are implemented in the project.
 
 
