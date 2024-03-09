@@ -7,6 +7,12 @@ The repository follows this folder structure:
 * `types`: Contains shared game data and types that are used by both the client and backend.
 
 ## Client
+ The client is represented by the game itself, developed using the Godot game engine. It adheres to the following file structure:
+
+* `addons`: This directory contains any additional plugins or modules for Godot, such as the Nakama plugin.
+* `assets`: This folder houses all raw image files and other resources required by the game.
+* `levels`: The main levels of the game are stored in this directory, including (but not limited to) the Menu, Game, and Map Editor levels.
+* `logic`: This is where the core logic of the game resides, with most of the game components and their respective scripts being located within this folder.
 
 # Map Structure
 The game provides its own human-readable map file, which aims to contain all the necessary information for saving the map on disk or synchronizing the full state of a game over multiplayer. The map file plays a crucial role in the game system, and the following image presents an overview of all its connections within the system.
