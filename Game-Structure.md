@@ -62,4 +62,6 @@ interface IPlayer {
 
 # Game Finite State Machine
 
+# Animation
+
 # Multiplayer
