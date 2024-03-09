@@ -1,6 +1,6 @@
 Welcome to the Codename-Recon wiki!
 
-Here you will find information of the project and more... 
+Here you will find information about the project and more.
 
 
 # Recomemndations
