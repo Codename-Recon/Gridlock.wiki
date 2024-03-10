@@ -74,10 +74,9 @@ The game uses a finite state machine (FSM) to manage its core game logic. It uti
 * `REFILLING`: This state allows the player to select which unit should be refilled with ammo and fuel. This state may be changed in the future since it currently follows incorrect game logic (all neighboring units should be refilled).
 * `DEPLOYING`: In this state, the player can select where the unit should be deployed. The action state determines where the carrying unit should go to deploy, while the deploying state determines which possible neighbor tile the carried unit should be deployed on.
 * `BUYING`: If the player selects a shop building (e.g., base), the game switches to the buying state, where the player can select which unit to buy.
+* `END_ROUND`: When the player selects the end-round button, the game switches to the end-round state. In this state, the game switches players and prepares for a new round. After preparing for the new round, it switches to the state `EARNING` to start the new round.
 
-At the beginning of each round, the game switches the current playing player and changes the state to `EARNING`.
-
-![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/fcad1d22-0163-409c-a930-6edc38b8ba81)
+![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/2ce9b724-7709-4d8d-90dc-20ace0f62dbe)
 
 For the FSM, the game utilizes the following events:
 
