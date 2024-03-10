@@ -14,6 +14,8 @@ The repository follows this folder structure:
 * `levels`: The main levels of the game are stored in this directory, including (but not limited to) the Menu, Game, and Map Editor levels.
 * `logic`: This is where the core logic of the game resides, with most of the game components and their respective scripts being located within this folder.
 
+# Code Structure
+
 # Map Structure
 The game provides its own human-readable map file, which aims to contain all the necessary information for saving the map on disk or synchronizing the full state of a game over multiplayer. The map file plays a crucial role in the game system, and the following image presents an overview of all its connections within the system.
 
