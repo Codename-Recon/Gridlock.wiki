@@ -75,7 +75,7 @@ The game uses a finite state machine (FSM) to manage its core game logic. It uti
 * `DEPLOYING`: In this state, the player can select where the unit should be deployed. The action state determines where the carrying unit should go to deploy, while the deploying state determines which possible neighbor tile the carried unit should be deployed on.
 * `BUYING`: If the player selects a shop building (e.g., base), the game switches to the buying state, where the player can select which unit to buy.
 
-At the beginning of each round, the game switches the current playing player and changes the state to `Earning`.
+At the beginning of each round, the game switches the current playing player and changes the state to `EARNING`.
 
 ![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/fcad1d22-0163-409c-a930-6edc38b8ba81)
 
