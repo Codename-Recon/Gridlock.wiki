@@ -63,7 +63,7 @@ interface IPlayer {
 ```
 
 # Game Finite State Machine
-![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/d6ea85ef-6440-4fcd-b32d-38e8bbd14456)
+![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/5d5d7955-bc90-4d25-a9ab-d4924f920da0)
 
 # Animation
 ![Animations](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/b3c2f9ef-0994-4ab1-a5d7-17e8893a9872)
