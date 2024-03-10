@@ -63,6 +63,7 @@ interface IPlayer {
 ```
 
 # Game Finite State Machine
+## States
 The game uses a finite state machine (FSM) to manage its core game logic. It utilizes the following states:
 
 * `EARNING`: When a round begins, the game evaluates and distributes the money earned by the current player.
@@ -78,6 +79,7 @@ The game uses a finite state machine (FSM) to manage its core game logic. It uti
 
 ![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/2ce9b724-7709-4d8d-90dc-20ace0f62dbe)
 
+## Events
 For the FSM, the game utilizes the following events:
 
 * `CLICKED_RIGHT`
