@@ -77,7 +77,7 @@ The game uses a finite state machine (FSM) to manage its core game logic. It uti
 
 At the beginning of each round, the game switches the current playing player and changes the state to `Earning`.
 
-![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/5d5d7955-bc90-4d25-a9ab-d4924f920da0)
+![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/fcad1d22-0163-409c-a930-6edc38b8ba81)
 
 For the FSM, the game utilizes the following events:
 
