@@ -63,6 +63,20 @@ interface IPlayer {
 ```
 
 # Game Finite State Machine
+The game uses a finite state machine (FSM) to manage its core game logic. It utilizes the following states:
+
+* `Earning`: When a round begins, the game evaluates and distributes the money earned by the current player.
+* `Repairing`: All repairable units (e.g., units on owned buildings) are repaired, and the corresponding funds are used.
+* `Selecting`: This is a primary state for the game, where the player can select units or buildings (e.g., purchasing new units). Most other states lead back to this state to return control to the player.
+* `Commanding`: When a unit is selected, the game switches to the commanding state. Here, the player can choose the tile where the unit should perform an action. It is also possible to launch a direct attack from the commanding state when clicking directly on an enemy unit.
+* `Action`: By selecting a reachable tile from commanding, the game switches to the action state. In this state, the game presents the player with all possible actions to be selected (e.g., attacking nearby units, refilling units, joining units, capturing). Some actions are more complex, so the game provides their own states.
+* `Attacking`: If the player selects the attacking action, the game switches to the attacking state, where the player can further select which unit needs to be attacked (in the action state, the player sets from where the unit should attack).
+* `Refilling`: This state allows the player to select which unit should be refilled with ammo and fuel. This state may be changed in the future since it currently follows incorrect game logic (all neighboring units should be refilled).
+* `Deploying`: In this state, the player can select where the unit should be deployed. The action state determines where the carrying unit should go to deploy, while the deploying state determines which possible neighbor tile the carried unit should be deployed on.
+* `Buying`: If the player selects a shop building (e.g., base), the game switches to the buying state, where the player can select which unit to buy.
+
+At the beginning of each round, the game switches the current playing player and changes the state to `Earning`.
+
 ![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/5d5d7955-bc90-4d25-a9ab-d4924f920da0)
 
 # Animation
