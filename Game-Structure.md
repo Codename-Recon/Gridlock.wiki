@@ -31,6 +31,7 @@ interface ITerrain {
   capture_value: number;
   owner: number;  // Player.ID
   ammo: number;
+  reverse_animation: bool; // for rivers flow direction
 }
 
 interface IUnit {
@@ -40,7 +41,8 @@ interface IUnit {
   ammo: number;
   carrying: IUnit[];
   owner: number;  // Player.ID
-  is_hidden: bool  // e.g. submerged submarines
+  is_hidden: bool;  // e.g. submerged submarines
+  ai_behavier: EAIBehavier;
 }
 
 interface MapFile {
