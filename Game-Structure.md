@@ -53,6 +53,7 @@ interface MapFile {
   terrain: ITerrain[][];
   units: IUnit[][];
   players: IPlayer[];
+  round: number;
 }
 
 interface IPlayer {
