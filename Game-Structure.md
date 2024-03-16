@@ -65,6 +65,10 @@ interface IPlayer {
 }
 ```
 
+The following image illustrates the relationship between file, map, and tile map. When creating or editing a map, the tile map is used for auto tiling, with its graphics hidden from the user. By placing a tile in the tile map, the correct tile is automatically set using auto tiling, and the corresponding terrain is created in the map node. The map node is presented to the user and is also used to set properties, such as whether the terrain is player-owned. The file structure is then used to store the map on the file system or for network communication.
+
+![map_handling](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/1be156b3-4e61-4201-a7e8-d2ab3baa96d5)
+
 # Game Finite State Machine
 ## States
 The game uses a finite state machine (FSM) to manage its core game logic. It utilizes the following states:
