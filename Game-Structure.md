@@ -26,7 +26,7 @@ The structure of the map is laid out with the following TypeScript types represe
 ``` typescript
 interface ITerrain {
   id: string;  // tile id e.g. RIVER
-  id_tile: string;  // exact tile id e.g. SWRIVER
+  tile_id: string;  // exact tile id e.g. SWRIVER
   health: number;
   capture_value: number;
   owner: number;  // Player.ID
