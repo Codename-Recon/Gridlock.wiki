@@ -46,6 +46,7 @@ interface IUnit {
 }
 
 interface MapFile {
+  version: string;  // Map file version number
   name: string;
   author: string;
   playerNum: number;
