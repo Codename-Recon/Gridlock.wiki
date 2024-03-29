@@ -31,6 +31,7 @@ interface ITerrain {
   capture_value: number;
   owner: number;  // Player.ID
   ammo: number;
+  ground_tile_id: string; // e.g. PLAIN
   reverse_animation: bool; // for rivers flow direction
 }
 
