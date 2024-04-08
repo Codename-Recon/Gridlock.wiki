@@ -50,6 +50,7 @@ interface MapFile {
   version: string;  // Map file version number
   name: string;
   author: string;
+  source: string;
   playerNum: number;
   shape: [number, number];
   terrain: ITerrain[][];
