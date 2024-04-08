@@ -59,8 +59,8 @@ interface MapFile {
 }
 
 interface IPlayer {
-  ID: number;
-  CO: ECO;
+  id: number;
+  co: ECO;
   country: ECountry;
   power: number;
   money: number;
