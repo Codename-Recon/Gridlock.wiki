@@ -43,8 +43,8 @@ interface IUnit {
   ammo: number;
   carrying: IUnit[];
   owner: number;  // Player.ID
-  is_capturing: bool;
-  is_hidden: bool;  // e.g. submerged submarines
+  capturing: bool;
+  hidden: bool;  // e.g. submerged submarines
   ai_behavier: EAIBehavier;
 }
 
