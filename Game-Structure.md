@@ -27,6 +27,7 @@ The structure of the map is laid out with the following TypeScript types represe
 interface ITerrain {
   id: string;  // tile id e.g. RIVER
   tile_id: string;  // exact tile id e.g. SWRIVER
+  unit: IUnit;
   health: number;
   capture_value: number;
   owner: number;  // Player.ID
@@ -51,10 +52,7 @@ interface MapFile {
   name: string;
   author: string;
   source: string;
-  playerNum: number;
-  shape: [number, number];
   terrain: ITerrain[][];
-  units: IUnit[][];
   players: IPlayer[];
   round: number;
 }
