@@ -41,7 +41,7 @@ interface IUnit {
   health: number;
   fuel: number;
   ammo: number;
-  carrying: IUnit[];
+  cargo: IUnit[];
   owner: number;  // Player.ID
   capturing: bool;
   hidden: bool;  // e.g. submerged submarines
