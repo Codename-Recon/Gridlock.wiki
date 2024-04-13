@@ -29,7 +29,7 @@ interface ITerrain {
   tile_id: string;  // exact tile id e.g. SWRIVER
   unit: IUnit;
   health: number;
-  capture_value: number;
+  capture_health: number;
   owner: number;  // Player.ID
   ammo: number;
   ground_tile_id: string; // e.g. PLAIN
