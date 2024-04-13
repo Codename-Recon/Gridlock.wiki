@@ -50,6 +50,7 @@ interface IUnit {
 interface MapFile {
   version: string;  // Map file version number
   name: string;
+  last_edited: number; // Unix timestamp
   author: string;
   source: string;
   terrain: ITerrain[][];
