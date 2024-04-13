@@ -30,8 +30,8 @@ interface ITerrain {
   unit: IUnit;
   health: number;
   capture_health: number;
-  owner: number;  // Player.ID
   ammo: number;
+  owner: number;  // Player.ID
   ground_tile_id: string; // e.g. PLAIN
   reverse_animation: bool; // for rivers flow direction
 }
