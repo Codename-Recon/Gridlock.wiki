@@ -45,7 +45,6 @@ interface IUnit {
   owner: number;  // Player.ID
   capturing: bool;
   hidden: bool;  // e.g. submerged submarines
-  ai_behavier: EAIBehavier;
 }
 
 interface MapFile {
