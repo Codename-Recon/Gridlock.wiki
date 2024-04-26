@@ -64,7 +64,7 @@ interface IPlayer {
 }
 ```
 
-Godot also implements for every class a @path and @subpath string. These values are optional.
+Godot also implements for every class a `@path` and `@subpath` string. These values are optional.
 
 The map file is stored as a `*.crm` file and is located in the user folder:
 * *Windows*: `%APPDATA%\Codename Recon`
