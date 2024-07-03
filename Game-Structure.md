@@ -81,6 +81,10 @@ The following image illustrates the relationship between file, map, and tile map
 
 ![map_handling](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/1be156b3-4e61-4201-a7e8-d2ab3baa96d5)
 
+## Values
+ * The players' `id` determine their associated color. An ID of **0** designates a neutral player, whose unit remains immobile and unaffected by others.
+* Players possess a `team` attribute, where an ID value of **0** signifies no team affiliation (neutrality), whereas any non-zero values correspond to specific teams that the players belong to.
+
 # Game Finite State Machine
 ## States
 The game uses a finite state machine (FSM) to manage its core game logic. It utilizes the following states:
