@@ -61,6 +61,7 @@ interface MapFile {
 interface IPlayer {
   id: number;
   money: number;
+  team: number;
 }
 ```
 
