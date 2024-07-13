@@ -12,6 +12,6 @@ Weblate is a web-based translation management system that allows our community m
 * **Multiple Languages:** Weblate supports a wide range of languages, enabling us to reach a global audience.
 * **Integration with Godot:** Weblate seamlessly integrates with our Godot game, simplifying the process of importing and exporting translations.
 
-## Translating
+## How to translate
 ## Adding new Keys
 ## Removing Keys
