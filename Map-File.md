@@ -1,3 +1,4 @@
+# Map
 The game provides its own human-readable map file, which aims to contain all the necessary information for saving the map on disk or synchronizing the full state of a game over multiplayer. The map file plays a crucial role in the game system, and the following image presents an overview of all its connections within the system.
 
 ![Untitled-2024-03-09-1551](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/121c2738-a8a0-45bd-b298-645a13973e1a)
