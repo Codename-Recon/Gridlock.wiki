@@ -1,3 +1,26 @@
+Gridlock will feature maps, scenarios, and full campaigns, organized using a nested structure:
+
+![Untitled-2024-06-08-1654(1)](https://github.com/user-attachments/assets/5c4b2781-1600-4fd7-bfc2-497534df5e2e)
+
+**Maps:**
+
+* The fundamental building block, designed for quick skirmish sessions.
+* Stored as a **map.json** file, compressed into a `*.glm` file.
+
+**Scenarios:**
+
+* Enhance maps by adding additional elements and objectives.
+* Combine a **map.json** and **scenario.json** file into a single `*.gls` file.
+
+**Campaigns:**
+
+* Collections of interconnected scenarios, forming a complete narrative.
+* Feature a folder structure for each scenario, containing **map.json** and **scenario.json** files.
+* A central **campaign.json** file holds all campaign-specific information.
+* Content is compressed into a `*.glc` file.
+
+This clear structure allows for modular content creation and flexible gameplay experiences within Gridlock.
+
 # Map
 The game provides its own human-readable map file, which aims to contain all the necessary information for saving the map on disk or synchronizing the full state of a game over multiplayer. The map file plays a crucial role in the game system, and the following image presents an overview of all its connections within the system.
 
