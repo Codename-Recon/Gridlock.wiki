@@ -73,9 +73,9 @@ interface IPlayer {
 Godot also implements for every class a `@path` and `@subpath` string. These values are optional.
 
 The map file is stored as a `*.glm` file and is located in the user folder:
-* *Windows*: `%APPDATA%\Codename Recon`
-* *macOS*: `~/Library/Application Support/Codename Recon`
-* *Linux*: `~/.local/share/Codename Recon`
+* *Windows*: `%APPDATA%\Gridlock`
+* *macOS*: `~/Library/Application Support/Gridlock`
+* *Linux*: `~/.local/share/Gridlock`
 
 The *.glm file is a ZIP-compressed file that contains the map.json file, which holds the map JSON information formatted as shown above.
   
