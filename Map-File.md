@@ -56,7 +56,7 @@ The map file is stored as a `*.glm` file and is located in the user folder:
 
 The *.glm file is a ZIP-compressed file that contains the map.json file, which holds the map JSON information formatted as shown above.
   
-![image](https://github.com/Codename-Recon/Codename-Recon/assets/1898454/b13cc4b4-49e5-4f6e-96df-7b1dc88a86f8)
+![image](https://github.com/user-attachments/assets/1f1a66f9-3993-476c-a5dc-5ad3ed6294dc)
   
   
 The following image illustrates the relationship between file, map, and tile map. When creating or editing a map, the tile map is used for auto tiling, with its graphics hidden from the user. By placing a tile in the tile map, the correct tile is automatically set using auto tiling, and the corresponding terrain is created in the map node. The map node is presented to the user and is also used to set properties, such as whether the terrain is player-owned. The file structure is then used to store the map on the file system or for network communication.
