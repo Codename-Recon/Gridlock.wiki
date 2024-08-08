@@ -10,7 +10,7 @@ Gridlock will feature maps, scenarios, and full campaigns, organized using a nes
 **Scenarios:**
 
 * Enhance maps by adding an additional **scenario.json** file for elements and objectives.
-* Combine a **map.json** and **scenario.json** file into a single `*.gls` file.
+* Combine the **map.json** and **scenario.json** file into a single `*.gls` file.
 
 **Campaigns:**
 
