@@ -14,9 +14,6 @@ The repository follows this folder structure:
 * `levels`: The main levels of the game are stored in this directory, including (but not limited to) the Menu, Game, and Map Editor levels.
 * `logic`: This is where the core logic of the game resides, with most of the game components and their respective scripts being located within this folder.
 
-# Code Structure
-
-
 # Game Finite State Machine
 ## States
 The game uses a finite state machine (FSM) to manage its core game logic. It utilizes the following states:
