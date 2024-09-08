@@ -98,8 +98,8 @@ The following image illustrates the relationship between file, map, and tile map
 interface ScenarioFile {
   version: string;  // Scenario file version number
   stats: IStats;  // Stats of the saved game
-  events: IEvent[];  // Events e.g. to trigger dialogs
   conditions: IConditions;
+  events: IEvent[];  // Events e.g. to trigger dialogs
 }
 
 interface IStats {
