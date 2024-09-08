@@ -97,7 +97,21 @@ The following image illustrates the relationship between file, map, and tile map
 ``` typescript
 interface ScenarioFile {
   version: string;  // Scenario file version number
+  stats: IStats;  // Stats of the saved game
   events: IEvent[];  // Events e.g. to trigger dialogs
+  conditions: IConditions;
+}
+
+interface IStats {
+  killed_units: number;
+  killed_value: number;
+  lost_units: number;
+  lost_value: number;
+  captured: number;
+}
+
+interface IConditions {
+  max_round: number;  // Player loses after that number of rounds
 }
 
 interface IEvent {
