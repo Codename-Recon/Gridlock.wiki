@@ -97,14 +97,11 @@ The following image illustrates the relationship between file, map, and tile map
 ``` typescript
 interface ScenarioFile {
   version: string;  // Scenario file version number
-  last_edited: number; // Unix timestamp
-  players: IPlayer[];
-  round: number;
+  events: IEvent[];  // Events e.g. to trigger dialogs
 }
 
-interface IPlayer {
-  id: number;
-  team: number;
+interface IEvent {
+  // tbd
 }
 ```
 
