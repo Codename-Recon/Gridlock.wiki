@@ -64,9 +64,12 @@ interface MapFile {
 }
 
 interface IPlayer {
-  id: number;
+  id: number;  // Neutral, Player 1, Player 2, ...
   money: number;
-  team: number;
+  team: number;  // None, Team 1, Team 2, ... 
+  co: number;
+  type: number;  // Local, Network, AI
+  ai_behavior: number;  // Easy, Medium, Hard, ...
 }
 ```
 
@@ -91,5 +94,18 @@ The following image illustrates the relationship between file, map, and tile map
 * Players possess a `team` attribute, where an ID value of **0** signifies no team affiliation (neutrality), whereas any non-zero values correspond to specific teams that the players belong to.
 
 # Scenarios
+``` typescript
+interface ScenarioFile {
+  version: string;  // Scenario file version number
+  last_edited: number; // Unix timestamp
+  players: IPlayer[];
+  round: number;
+}
+
+interface IPlayer {
+  id: number;
+  team: number;
+}
+```
 
 # Campaigns
