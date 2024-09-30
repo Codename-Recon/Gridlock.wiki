@@ -100,7 +100,7 @@ interface ScenarioFile {
   order: number // Mission order e.g. for bootcamp
   stats: IStats;  // Stats of the saved game
   conditions: IConditions;
-  events: IEvent[];  // Events e.g. to trigger dialogs
+  events: IEvent[];  // tbd - Events e.g. to trigger dialogs
 }
 
 interface IStats {
