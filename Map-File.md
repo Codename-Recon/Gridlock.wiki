@@ -29,6 +29,17 @@ The game provides its own human-readable map file, which aims to contain all the
 
 The structure of the map is laid out with the following TypeScript types representing its components. The actual map file is saved in JSON format
 ``` typescript
+interface MapFile {
+  version: string;  // Map file version number
+  name: string;
+  last_edited: number; // Unix timestamp
+  author: string;
+  source: string;
+  terrain: ITerrain[][];
+  players: IPlayer[];
+  round: number;
+}
+
 interface ITerrain {
   id: string;  // tile id e.g. RIVER
   tile_id: string;  // exact tile id e.g. SWRIVER
@@ -50,17 +61,6 @@ interface IUnit {
   owner: number;  // Player.ID
   capturing: bool;
   hidden: bool;  // e.g. submerged submarines
-}
-
-interface MapFile {
-  version: string;  // Map file version number
-  name: string;
-  last_edited: number; // Unix timestamp
-  author: string;
-  source: string;
-  terrain: ITerrain[][];
-  players: IPlayer[];
-  round: number;
 }
 
 interface IPlayer {
