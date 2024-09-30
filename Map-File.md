@@ -112,7 +112,7 @@ interface IStats {
 
 interface IConditions {
   max_round: number;  // Player loses after that number of rounds
-  s_rank: IStats  // Stats needed for S rank
+  s_rank_stats: IStats  // Stats needed for S rank
 }
 
 interface IEvent {
