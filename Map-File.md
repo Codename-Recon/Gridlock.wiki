@@ -110,8 +110,8 @@ interface IStats {
 
 interface IConditions {
   max_round: number;  // Player loses after that number of rounds
-  a_round: number;  // Player loses after that number of rounds
-  c_round: number;  // Player loses after that number of rounds
+  a_round: number;  // The round value where the rank moves from S to A
+  c_round: number;  // The round value where the rank moves from B to C
 }
 
 interface IEvent {
