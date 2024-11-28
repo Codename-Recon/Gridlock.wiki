@@ -97,6 +97,7 @@ The following image illustrates the relationship between file, map, and tile map
 ``` typescript
 interface ScenarioFile {
   version: string;  // Scenario file version number
+  id: string; // Identification e.g. for saved progress
   order: number // Mission order e.g. for bootcamp
   stats: IStats;  // Stats of the saved game
   conditions: IConditions;
