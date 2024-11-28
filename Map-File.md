@@ -104,16 +104,14 @@ interface ScenarioFile {
 }
 
 interface IStats {
-  killed_units: number;
   killed_value: number;
-  lost_units: number;
   lost_value: number;
-  captured: number;
 }
 
 interface IConditions {
   max_round: number;  // Player loses after that number of rounds
-  s_rank_stats: IStats  // Stats needed for S rank
+  a_round: number;  // Player loses after that number of rounds
+  c_round: number;  // Player loses after that number of rounds
 }
 
 interface IEvent {
